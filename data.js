@@ -8,7 +8,7 @@
 const DAYS = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado"];
 
 /* Assinatura desenhada no rodapé de toda imagem. */
-const SIGNATURE = "@lhpbrambila";
+const SIGNATURE = "@obrambila";
 
 /* Cada paisagem é UMA cena completa e coerente (pt = nome exibido, en = descrição para a IA).
    Só paisagens naturais: sem pessoas, animais, construções ou objetos soltos. */
